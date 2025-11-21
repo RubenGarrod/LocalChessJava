@@ -47,11 +47,16 @@ DAM2Chess es una aplicación de escritorio que implementa un juego de ajedrez co
 
 ## 🚀 Instalación y Ejecución
 
-### Opción 1: Ejecutar JAR precompilado
+### Requisitos
+- **Java 17 o superior** instalado en tu sistema
+- Puedes descargarlo desde [oracle.com/java](https://www.oracle.com/java/technologies/downloads/)
 
-1. Descarga el archivo `DAM2Chess.jar` desde la carpeta `store/`
-2. Asegúrate de tener Java instalado
-3. Ejecuta el archivo:
+### Opción 1: Ejecutar desde la Release (recomendado)
+
+1. Ve a la sección [Releases](https://github.com/rubengarrod/LocalChessJava/releases)
+2. Descarga la última versión
+3. **En Windows**: Ejecuta `DAM2Chess.bat` con doble clic
+4. **En Linux/Mac**: Ejecuta desde terminal:
    ```bash
    java -jar DAM2Chess.jar
    ```

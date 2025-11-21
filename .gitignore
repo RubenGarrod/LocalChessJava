@@ -58,3 +58,6 @@ snapshot/
 # OS specific
 .DS_Store
 Thumbs.db
+
+# Claude AI assistant
+.claude/
