@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"componentes"},{"l":"GUI"},{"l":"i18n"},{"l":"img"},{"l":"model"},{"l":"model.piezas"},{"l":"model.usuarios"},{"l":"preferencias"}];updateSearchResults();
